@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skycast — Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="logo">☁️ Skycast</div>
+    <div class="search">
+      <input id="q" type="text" placeholder="Search city…" autocomplete="off" />
+      <button id="go">Search</button>
+      <button id="loc" class="ghost">📍 My location</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card hero">
+      <div class="img" id="img"></div>
+      <div class="info">
+        <p class="muted" id="meta">Loading…</p>
+        <h1 id="city">—</h1>
+        <div class="row"><span id="icon" class="icon">⛅</span><span id="temp" class="temp">--°</span></div>
+        <p id="desc" class="muted">—</p>
+        <div class="stats">
+          <div><span>Feels like</span><b id="feels">--</b></div>
+          <div><span>Humidity</span><b id="hum">--</b></div>
+          <div><span>Wind</span><b id="wind">--</b></div>
+          <div><span>Rain</span><b id="rain">--</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What to wear</h2>
+      <div id="advice"></div>
+    </section>
+
+    <section class="card full">
+      <h2>7-day forecast</h2>
+      <div id="days" class="days"></div>
+    </section>
+
+    <section class="card full">
+      <h2>Compare cities</h2>
+      <div class="cmp-form">
+        <input id="q2" type="text" placeholder="Second city, e.g. Tokyo" />
+        <button id="cmp">Compare</button>
+      </div>
+      <p id="cmpMsg" class="muted"></p>
+      <div id="cmpOut" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <footer class="muted foot">Data: Open-Meteo · Images: Wikipedia</footer>
+  <script src="script.js"></script>
+</body>
+</html>
